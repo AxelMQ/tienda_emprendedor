@@ -1,0 +1,99 @@
+@startuml Diagrama_Clases_Conceptual_Corregido
+!theme plain
+skinparam classAttributeIconSize 0
+
+title Diagrama de Clases Conceptual - Sistema de Gestión de Tienda\n(Versión Corregida)
+
+' ============================================
+' CLASES
+' ============================================
+
+class Categoria {
+  - id : int
+  - nombre : string
+  - descripcion : string
+}
+
+class Producto {
+  - id : int
+  - nombre : string
+  - descripcion : string
+  - stock : int
+  - precio_venta : decimal
+  - precio_compra : decimal
+}
+
+class DetalleVenta {
+  - id : int
+  - cantidad : int
+  - subtotal : decimal
+}
+
+class Venta {
+  - id : int
+  - fecha : date
+  - estado : string
+  - metodoPago : string
+  - costoDelivery : decimal
+  - montoTotal : decimal
+}
+
+class Pedido {
+  - id : int
+  - estado : string
+  - direccion_entrega : string
+}
+
+abstract class Persona {
+  - id : int
+  - nombre : string
+  - celular : string
+}
+
+class Cliente {
+  - direccion : string
+}
+
+class Repartidor {
+  - placa : string
+}
+
+' ============================================
+' RELACIONES
+' ============================================
+
+' Producto - Categoria
+Producto "1..*" -- "1" Categoria : pertenece
+
+' CORRECCIÓN: Agregar relación DetalleVenta - Producto
+DetalleVenta "1..*" -- "1" Producto : es_de
+
+' CORRECCIÓN: Multiplicidad Venta - DetalleVenta
+Venta "1" -- "1..*" DetalleVenta : contiene
+
+' Venta - Pedido (ya estaba correcto)
+Venta "1" -- "0..1" Pedido : Pertenece
+
+' Venta - Cliente
+Venta "1" -- "1" Cliente : tiene
+
+' Pedido - Repartidor
+Pedido "0..*" -- "0..1" Repartidor : asignado_a
+
+' Herencia
+Persona <|-- Cliente
+Persona <|-- Repartidor
+
+note right of DetalleVenta
+  **CORRECCIÓN APLICADA:**
+  - Agregada relación con Producto
+  - Corregida multiplicidad con Venta
+end note
+
+note right of Venta
+  **CORRECCIÓN APLICADA:**
+  - Multiplicidad con DetalleVenta: (1) → (1..*)
+end note
+
+@enduml
+

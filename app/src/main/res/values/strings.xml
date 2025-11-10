@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tienda Emprendedor</string>
+    
+    <!-- Navegación -->
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_productos">Productos</string>
+    <string name="nav_ventas">Ventas</string>
+    <string name="nav_pedidos">Pedidos</string>
+    <string name="nav_clientes">Clientes</string>
+    <string name="nav_reportes">Reportes</string>
+    
+    <!-- Productos -->
+    <string name="titulo_productos">Productos</string>
+    <string name="agregar_producto">Agregar Producto</string>
+    <string name="editar_producto">Editar Producto</string>
+    <string name="eliminar_producto">Eliminar Producto</string>
+    <string name="buscar_producto">Buscar producto...</string>
+    
+    <!-- Ventas -->
+    <string name="titulo_ventas">Ventas</string>
+    <string name="nueva_venta">Nueva Venta</string>
+    <string name="historial_ventas">Historial de Ventas</string>
+    
+    <!-- Pedidos -->
+    <string name="titulo_pedidos">Pedidos</string>
+    <string name="nuevo_pedido">Nuevo Pedido</string>
+    
+    <!-- Clientes -->
+    <string name="titulo_clientes">Clientes</string>
+    <string name="agregar_cliente">Agregar Cliente</string>
+    
+    <!-- Reportes -->
+    <string name="titulo_reportes">Reportes</string>
+    
+    <!-- Mensajes -->
+    <string name="guardado_exitoso">Guardado exitoso</string>
+    <string name="error_guardar">Error al guardar</string>
+    <string name="eliminado_exitoso">Eliminado exitosamente</string>
+    <string name="confirmar_eliminar">¿Está seguro de eliminar?</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_titulo">Dashboard</string>
+    <string name="dashboard_bienvenido">Bienvenido</string>
+    <string name="dashboard_resumen">Resumen del día</string>
+    <string name="dashboard_descripcion_productos">Gestiona tu inventario de productos</string>
+    <string name="dashboard_descripcion_ventas">Registra y consulta tus ventas</string>
+    <string name="dashboard_descripcion_pedidos">Administra los pedidos de envío</string>
+    <string name="dashboard_descripcion_clientes">Base de datos de clientes</string>
+    <string name="dashboard_descripcion_reportes">Estadísticas y reportes</string>
+</resources>
+
